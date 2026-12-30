@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [4.1.1] - 2026-12-30
+
+### Changed
+
+- `brick/math` accepts `^0.18 || ^0.19 || ^0.20`, where only 0.18 and 0.19 were accepted.
+- The company Netresearch DTT GmbH is Lufox Digital GmbH now. The author, the licence
+  and the links name the new company; the package name stays `netresearch/sdk-eu-vat`.
+
 ## [4.1.0] - 2026-07-31
 
 ### Changed
