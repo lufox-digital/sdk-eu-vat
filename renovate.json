@@ -2,5 +2,12 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "github>lufox-digital/renovate-config"
+  ],
+  "packageRules": [
+    {
+      "description": "php-vcr allows event-dispatcher up to version 7, so version 8 can never be installed. Lift this when php-vcr allows it.",
+      "matchPackageNames": ["symfony/event-dispatcher"],
+      "allowedVersions": "<8"
+    }
   ]
 }
