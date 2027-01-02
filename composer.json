@@ -68,7 +68,7 @@
         "cs-fix": "phpcbf",
         "rector": "rector process --dry-run",
         "rector:fix": "rector process",
-        "phpmd": "phpmd src text phpmd.xml",
+        "phpmd": "phpmd analyze src --format text --ruleset phpmd.xml",
         "quality": [
             "@analyse",
             "@cs-check",
